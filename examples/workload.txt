@@ -1,0 +1,9 @@
+# For: nexus schedule examples/workload.txt --quantum 4
+# Times are in ms. The last two columns are optional: after how much CPU time the
+# process waits for I/O, and for how long.
+#
+# name     arrival  burst  priority  io_every  io_time
+editor     0        12     1         2         6
+compiler   0        40     3
+backup     4        30     5
+query      10       6      0
