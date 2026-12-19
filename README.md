@@ -3,6 +3,7 @@
 A process and resource manager for Linux that also teaches the classic operating system algorithms. It supervises real programs, enforces real limits, and runs the textbook algorithms next to them, so that theory and practice can be compared. It was built as an Operating Systems course project.
 
 **Demo video (3 min, with narration):** [docs/OS-Nexus-demo.mp4](docs/OS-Nexus-demo.mp4)
+Drive Link For the video : https://drive.google.com/drive/folders/1cJe4zdANCD7JG7XhjrH9FW1sNgX51oMf?usp=drive_link
 
 ![Overview page](docs/screenshots/overview.png)
 
